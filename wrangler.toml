@@ -1,0 +1,12 @@
+name = "xhs-real"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+[browser]
+binding = "BROWSER"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "你的D1数据库名"
+database_id = "你的D1数据库ID"
